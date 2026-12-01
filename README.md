@@ -92,7 +92,7 @@ EUR/PLN:
 ### Wykres porównawczy:
 ![Brent, EUR/PLN i USD/PLN – serie przeskalowane do 100](data/wykres_porownawczy.png) 
 
-*Opis: Wszystkie serie przeskalowano tak, by 1 stycznia \= 100\. Brent zmieniał się bardzo mocno: w kwietniu osiągnął ok. 220 (ponad dwukrotnie więcej niż na starcie), w czerwcu spadł do ok. 110, w październiku wrócił do ok. 210-220, a pod koniec okresu spadł do ok. 145\. Kursy walut zmieniały się znacznie mniej (USD/PLN w przedziale ok. 97-111, EUR/PLN ok. 100-105). Na wykresie widać też wspólny trend wzrostowy złotowych kursów w drugiej połowie roku, dlatego do analizy używam zmian dziennych, a nie poziomów.*
+*Opis: Wszystkie serie przeskalowano tak, by 1 stycznia \= 100\. Brent zmieniał się bardzo mocno: w kwietniu osiągnął ok. 220 (ponad dwukrotnie więcej niż na starcie), w czerwcu spadł do ok. 110, w październiku wrócił do ok. 210-220, a pod koniec okresu spadł do ok. 145\. Kursy walut zmieniały się znacznie mniej (USD/PLN w przedziale ok. 97-110, EUR/PLN ok. 100-105). Na wykresie widać też wspólny trend wzrostowy złotowych kursów w drugiej połowie roku, dlatego do analizy używam zmian dziennych, a nie poziomów.*
 
 ### Wykres zmian dziennych:
 ![Dzienne zmiany procentowe](data/wykres_zmian_dziennych.png)
@@ -107,7 +107,7 @@ EUR/PLN:
 
 ### Korelacja krocząca (30 notowań)
 
-![Korelacja krocząca zmian dziennych Brent vs kursy walut](data/korelacja_kroczaca.png)\[data/korelacja\_kroczaca.png\]
+![Korelacja krocząca zmian dziennych Brent vs kursy walut](data/korelacja_kroczaca.png)
 
 *Opis:  Korelacja Brent z kursami zmienia się w czasie: jest wysoka (ok. 0,4-0,6) w marcu oraz od maja do połowy czerwca, a od lipca do października oscyluje blisko zera. Szare pasmo oznacza strefę szumu (±0,36), w której wartości trudno odróżnić od zera. Pomarańczowe linie i pasy to szoki geopolityczne oraz okna 30 notowań po nich, a szare linie przerywane to posiedzenia RPP. Obie pary walutowe zmieniają się bardzo podobnie.*
 
@@ -187,13 +187,14 @@ Model w Excelu, który pokazuje, **jak roczny koszt paliwa firmy transportowej z
 ## Główny wniosek
 Przy założeniach modelu roczny koszt paliwa wynosi ok. 11,3 mln zł. Wykres tornado pokazuje, że:
 
-Zmienna (jedna naraz)	Zmiana kosztu rocznego
-Przebieg miesięczny ±20% (8-12 tys. km)	ok. ±2,26 mln zł
-Zużycie paliwa ±10%	ok. ±1,13 mln zł
-Cena ropy Brent: zakres średnich miesięcznych z 2026 r. (ok. −26% … +37%)	od ok. −0,91 do +1,32 mln zł
-Kurs USD/PLN: zakres średnich miesięcznych z 2026 r. (ok. −9% … 0%)	od ok. −0,31 do +0,01 mln zł
+| Zmienna (jedna naraz) | Zmiana kosztu rocznego |
+| :---- | :---- |
+| Przebieg miesięczny ±20% (8-12 tys. km) | ok. ±2,26 mln zł |
+| **Zużycie paliwa ±10%** | **ok. ±1,13 mln zł** |
+| Cena ropy Brent: zakres średnich miesięcznych z 2026 r. (ok. −26% … +37%) | od ok. −0,91 do +1,32 mln zł |
+| Kurs USD/PLN: zakres średnich miesięcznych z 2026 r. (ok. −9% … 0%) | od ok. −0,31 do +0,01 mln zł |
 
-Największy wpływ na koszt ma skala floty: przebieg (±2,26 mln zł). Wahania Brenta z 2026 r. dają rozstęp (ok. 2,2 mln zł) zbliżony do zmiany zużycia o ±10%, a kurs USD/PLN ma najmniejszy wpływ. Wniosek dotyczy modelu ze stałą marżą rafineryjną i pass-through = 1 (patrz Ograniczenia): gdyby marża rosła razem z ropą, wpływ Brenta byłby większy.
+**Największy wpływ na koszt ma skala floty: przebieg (±2,26 mln zł). Wahania Brenta z 2026 r. dają rozstęp (ok. 2,2 mln zł) zbliżony do zmiany zużycia o ±10%, a kurs USD/PLN ma najmniejszy wpływ. Wniosek dotyczy modelu ze stałą marżą rafineryjną i pass-through = 1 (patrz Ograniczenia): gdyby marża rosła razem z ropą, wpływ Brenta byłby większy.**
 
 Dwa scenariusze oparte na danych rynkowych z 2026 r.: ropa w górę 12,64 mln zł (+11,6%) i ropa w dół 10,20 mln zł (−9,9%).
 
@@ -206,7 +207,7 @@ Dwa scenariusze oparte na danych rynkowych z 2026 r.: ropa w górę 12,64 mln z�
 | Zużycie paliwa | 33 l/100 km | logifie.com (zużycie ciągników siodłowych w Europie) |
 | Cena bazowa diesla | 7,72 zł/l brutto | stan na 10.11.2026, czyli koniec okresu danych |
 | Brent bazowy | 90,16 USD/bbl | z analizy (10.11.2026) |
-| USD/PLN bazowy | 3,91 | z analizy (10.11.2026) |
+| USD/PLN bazowy | 3,9099 | z analizy (10.11.2026) |
 | Litry na baryłkę | 159 |  |
 
 &nbsp;
@@ -258,7 +259,7 @@ Brent bazowy w zł/l (10.11.2026): 90,16 × 3,9099 ÷ 159 = 2,2171 zł/l.
 
 &nbsp;
 
-**Tabela wrażliwości:** roczny koszt paliwa (zł) przy zmianie Brent (wiersze) i USD/PLN (kolumny) względem bazy z 10.11.2026. Kurs USD/PLN w 2026 r. (średnie miesięczne) mieścił się w przedziale ok. \-9% … 0% względem bazy, więc prawa część tabeli to scenariusze spoza doświadczenia 2026\. Brent w 2026 r.: ok. \-27% … \+35%. Pass-through \= 1,0.
+**Tabela wrażliwości:** roczny koszt paliwa (zł) przy zmianie Brent (wiersze) i USD/PLN (kolumny) względem bazy z 10.11.2026. Kurs USD/PLN w 2026 r. (średnie miesięczne) mieścił się w przedziale ok. \-9% … 0% względem bazy, więc prawa część tabeli to scenariusze spoza doświadczenia 2026\. Brent w 2026 r.: ok. \-26% … \+37%. Pass-through \= 1,0.
 
 ## Kontrole poprawności
 
@@ -270,7 +271,7 @@ Brent bazowy w zł/l (10.11.2026): 90,16 × 3,9099 ÷ 159 = 2,2171 zł/l.
 ## Ograniczenia
 
 - Przebieg (8-12 tys. km) pochodzi z wypowiedzi kierowców w internecie \- nie da się go dokładnie zweryfikować,  dlatego jest przyjęty w modelu jako założenie.  
-- Pominięty crack spread: Brent to ok. ok. 41% (2,22 z 5,375 zł/l) ceny hurtowej bez podatków, a reszta zależy od marży rafineryjnej, której model nie zmienia.  
+- Pominięty crack spread: Brent to ok. 41% (2,22 z 5,375 zł/l) ceny hurtowej bez podatków, a reszta zależy od marży rafineryjnej, której model nie zmienia.  
 - Marża stacji jest wyliczona jako reszta i stała w zł/l. Pass-through jest stały i bez opóźnień.  
 - Obniżona akcyza na diesel (880 zamiast 1160 zł/1000 l) i VAT 8% obowiązują od 3.10.2026 do końca 2026 r. (wg Interii). Budżet obejmuje 12 miesięcy, więc po powrocie akcyzy do poprzedniego poziomu cena netto wzrosłaby o ok. 0,28 zł/l, czyli o ok. 0,44 mln zł rocznie (+3,9%). Model tego nie uwzględnia.
 - Brak sezonowości: zużycie paliwa jest uznane jako stałe w ciągu roku.  
